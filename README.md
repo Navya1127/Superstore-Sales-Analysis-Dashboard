@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 \# Superstore Sales Analysis Dashboard
 
 
@@ -256,3 +257,7 @@ The Superstore Sales Analysis Dashboard provides an interactive way to explore r
 
 This project demonstrates practical skills in data visualization, business intelligence, and analytical reporting.
 
+=======
+# Superstore-Sales-Analysis-Dashboard
+Interactive Superstore Sales Analysis Dashboard built using Microsoft Power BI to analyze sales performance, profitability, regional trends, and customer segments through KPIs, charts, and interactive filters. Includes the dashboard, dataset, and PowerPoint presentation.
+>>>>>>> 7d2bbe751ab3a1f2ebca62118b490342d17dcfe2
